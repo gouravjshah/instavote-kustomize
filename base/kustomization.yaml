@@ -9,7 +9,7 @@ resources:
   - result-deployment.yaml
   - result-service.yaml
 
-namespace: dev
+namespace: instavote
 
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
